@@ -1,0 +1,220 @@
+:root {
+    --bg: #f4f4f4;
+    --fg: #333;
+    --muted: #666;
+    --brand: #007bff;
+    --brand-contrast: #0056b3;
+    --font-sans: Arial, sans-serif;
+    --font-mono: monospace;
+    --h1: 2rem;
+    --h2: 1.5rem;
+    --body: 1rem;
+    --space-1: 5px;
+    --space-2: 10px;
+    --space-3: 15px;
+    --space-4: 20px;
+    --space-5: 25px;
+    --border-radius: 8px;
+    --shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-sans);
+    background-color: var(--bg);
+    color: var(--fg);
+    line-height: 1.6;
+    padding: var(--space-4);
+}
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.registration-form {
+    background-color: white;
+    padding: var(--space-4);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+}
+
+h1 {
+    font-size: var(--h1);
+    color: var(--brand);
+    text-align: center;
+    margin-bottom: var(--space-4);
+}
+
+.form-section {
+    margin-bottom: var(--space-4);
+    padding: var(--space-3);
+    border: 1px solid #eee;
+    border-radius: var(--border-radius);
+}
+
+h2 {
+    font-size: var(--h2);
+    color: var(--brand);
+    margin-bottom: var(--space-3);
+}
+
+.form-group {
+    margin-bottom: var(--space-3);
+}
+
+label {
+    display: block;
+    margin-bottom: var(--space-1);
+    color: var(--muted);
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"],
+input[type="url"],
+input[type="number"],
+input[type="search"],
+input[type="date"],
+input[type="week"],
+input[type="month"],
+input[type="time"],
+select,
+textarea {
+    width: 100%;
+    padding: var(--space-2);
+    border: 1px solid #ddd;
+    border-radius: var(--border-radius);
+    font-size: var(--body);
+}
+
+input[type="color"] {
+    width: 100px;
+    height: 40px;
+    padding: var(--space-1);
+}
+
+input[type="range"] {
+    width: 100%;
+}
+
+input[type="file"] {
+    padding: var(--space-2);
+    border: 1px dashed #ddd;
+    border-radius: var(--border-radius);
+    width: 100%;
+}
+
+.radio-group,
+.checkbox-group {
+    display: flex;
+    gap: var(--space-3);
+    margin-top: var(--space-2);
+}
+
+.radio-group label,
+.checkbox-group label {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-1);
+    font-weight: normal;
+    margin: 0;
+}
+
+select[multiple] {
+    height: 120px;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.form-controls {
+    display: flex;
+    gap: var(--space-3);
+    justify-content: center;
+    margin-top: var(--space-4);
+}
+
+button {
+    padding: var(--space-2) var(--space-4);
+    border: none;
+    border-radius: var(--border-radius);
+    font-size: var(--body);
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button[type="submit"] {
+    background-color: var(--brand);
+    color: white;
+}
+
+button[type="submit"]:hover {
+    background-color: var(--brand-contrast);
+}
+
+button[type="reset"] {
+    background-color: var(--muted);
+    color: white;
+}
+
+button[type="reset"]:hover {
+    background-color: #555;
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: var(--space-2);
+    }
+    
+    .registration-form {
+        padding: var(--space-3);
+    }
+    
+    .radio-group,
+    .checkbox-group {
+        flex-direction: column;
+        gap: var(--space-2);
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg: #222;
+        --fg: #eee;
+        --muted: #888;
+        --brand: #0056b3;
+        --brand-contrast: #003b7a;
+    }
+    
+    .registration-form {
+        background-color: #333;
+    }
+    
+    input[type="text"],
+    input[type="email"],
+    input[type="password"],
+    input[type="tel"],
+    input[type="url"],
+    input[type="number"],
+    input[type="search"],
+    input[type="date"],
+    input[type="week"],
+    input[type="month"],
+    input[type="time"],
+    select,
+    textarea {
+        background-color: #444;
+        border-color: #555;
+        color: white;
+    }
+}
